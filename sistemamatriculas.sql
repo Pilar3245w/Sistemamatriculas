@@ -42,8 +42,7 @@ CREATE TABLE `administrador` (
 --
 
 INSERT INTO `administrador` (`id_administrador`, `nombre`, `usuario`, `contraseña`, `correo`, `telefono`, `fecha_registro`) VALUES
-(1, 'Administrador Principal', 'admin', '0192023a7bbd73250516f069df18b500', 'admin@colegio.com', '999999999', '2025-11-03 00:19:04');
-
+(1, 'Profesor Caballero ', 'admin', '0192023a7bbd73250516f069df18b500', 'caballero@colegio.com', '923465537', '2025-11-03 00:19:04');
 -- --------------------------------------------------------
 
 --
